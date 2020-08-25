@@ -4,9 +4,8 @@ Welcome to the CCAIR wiki!
 Release: 1.0 (mvp)
 
 
-##Team##
-##Engineering##
 
+## Contributors
 
 Designers
 
