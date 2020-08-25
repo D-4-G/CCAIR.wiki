@@ -1,6 +1,3 @@
-Welcome to the CCAIR wiki!
-
-
 ## Release: 1.0 (mvp)
 
 # Goal
