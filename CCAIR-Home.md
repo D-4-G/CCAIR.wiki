@@ -14,6 +14,14 @@ Create MVP of clean air web-app that will generate heat maps and automate conver
 * Global Settings Module
 * AQI Color Scale Module
 
+
+
+
+
+
+
+
+
 ## Contributors
 
 ### Engineering
@@ -26,19 +34,13 @@ Create MVP of clean air web-app that will generate heat maps and automate conver
 * Michelle Lee
 * Patrick Bowman
 
-
 ### Testing
 * Tiffany Feng
-
 
 ### PM
 * Eddie Park
 
-
-***
-
-
 ### Stakeholders
-Tim Dye
-Jen Lentz
+* Tim Dye
+* Jen Lentz
 
