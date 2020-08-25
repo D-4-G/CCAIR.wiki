@@ -7,19 +7,29 @@ Release: 1.0 (mvp)
 
 ## Contributors
 
-Designers
+### Engineering
 
-Data Science
+### Design
+* Jesse Mann
 
-Testers
+### Data Science
+* Ivan Escusa
+* Michelle Lee
+* Patrick Bowman
+
+
+### Testing
 * Tiffany Feng
 
 
-PM
-* Eddie
+### PM
+* Eddie Park
 
 
+***
 
-Stakeholders
+
+### Stakeholders
 Tim Dye
 Jen Lentz
+
