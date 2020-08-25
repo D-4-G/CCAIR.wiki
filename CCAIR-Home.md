@@ -6,13 +6,13 @@ Create MVP of clean air web-app that will generate heat maps and automate conver
 ***
 
 # Requirements
-Modular Dashboard
-Map Module
-Calendar Module
-Sensor List Module
-Export Data Functionality
-Global Settings Module
-AQI Color Scale Module
+* Modular Dashboard
+* Map Module
+* Calendar Module
+* Sensor List Module
+* Export Data Functionality
+* Global Settings Module
+* AQI Color Scale Module
 
 ## Contributors
 
